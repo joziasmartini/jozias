@@ -1,14 +1,14 @@
 window.siteTranslations = {
   en: {
-    pageTitle: "Jozias Martini — Technology, Education & Inclusion",
+    pageTitle: "Jozias Martini — Building a better future for humankind through technology, education, and inclusion.",
     pageDescription: "Project portfolio of Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Radar, Liga dos Heróis, and Impulse.",
-    openGraphTitle: "Jozias Martini — Technology, Education & Inclusion",
+    openGraphTitle: "Jozias Martini — Building a better future for humankind through technology, education, and inclusion.",
     openGraphDescription: "Founder & CTO at Future Systems. Explore projects in applied AI, inclusive education, social impact, and technology.",
     openGraphLocale: "en_US",
-    twitterTitle: "Jozias Martini — Technology, Education & Inclusion",
+    twitterTitle: "Jozias Martini — Building a better future for humankind through technology, education, and inclusion.",
     twitterDescription: "Projects by Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Radar, Liga dos Heróis, and Impulse.",
     profileImageAlt: "Portrait of Jozias Martini",
-    profileSubtitle: "Technology, Education & Inclusion",
+    profileSubtitle: "Building a better future for humankind through technology, education, and inclusion.",
     emailLabel: "Email",
     projectsLabel: "Projects",
     tagFutureSystems: "Systems & AI",
