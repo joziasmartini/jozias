@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title data-i18n="pageTitle">Jozias Martini — Construindo um futuro melhor para os humanos através da tecnologia, educação e inclusão.</title>
-  <meta name="description" content="Portfólio de projetos de Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Radar, Liga dos Heróis e Impulse." data-i18n-content="pageDescription" />
+  <meta name="description" content="Portfólio de projetos de Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Liga dos Heróis e Carreira.click." data-i18n-content="pageDescription" />
   <meta name="author" content="Jozias Martini" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#FAFAFA" />
@@ -20,7 +20,7 @@
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Jozias Martini — Construindo um futuro melhor para os humanos através da tecnologia, educação e inclusão." data-i18n-content="twitterTitle" />
-  <meta name="twitter:description" content="Portfólio de projetos: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Radar, Liga dos Heróis e Impulse." data-i18n-content="twitterDescription" />
+  <meta name="twitter:description" content="Portfólio de projetos: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Liga dos Heróis e Carreira.click." data-i18n-content="twitterDescription" />
   <meta name="twitter:image" content="https://placehold.co/1200x630/111113/FAFAFA?text=Jozias+Martini" />
 
   <!-- Google Fonts: Space Grotesk & JetBrains Mono -->
@@ -51,9 +51,8 @@
       { "@type": "Organization", "name": "Azuli", "url": "https://azulieditora.com" },
       { "@type": "Organization", "name": "Psicológica", "url": "https://psicologica.net.br" },
       { "@type": "Organization", "name": "Scientific", "url": "https://scientific.futuresystems.tech" },
-      { "@type": "Organization", "name": "Radar", "url": "https://radar.futuresystems.tech" },
       { "@type": "Organization", "name": "Liga dos Heróis", "url": "https://ligadosherois.org" },
-      { "@type": "Organization", "name": "Impulse", "url": "https://impulse.futuresystems.tech" }
+      { "@type": "Organization", "name": "Carreira.click", "url": "https://carreira.click" }
     ]
   }
   </script>
@@ -187,6 +186,30 @@
       gap: 16px;
     }
 
+    .more-projects {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      order: 2;
+    }
+
+    .more-projects[hidden] {
+      display: none;
+    }
+
+    .more-projects-toggle {
+      align-self: center;
+      order: 1;
+    }
+
+    .projects.is-expanded .more-projects-toggle {
+      order: 3;
+    }
+
+    .more-card--radar { order: 0; }
+    .more-card--psychologica { order: 1; }
+    .more-card--scientific { order: 2; }
+
     .card {
       display: grid;
       grid-template-columns: 156px 1fr;
@@ -275,24 +298,7 @@
       color: var(--ink-muted);
     }
 
-    /* ================================
-       RODAPÉ
-       ================================ */
-    .footer {
-      margin-top: 52px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      color: var(--ink-muted);
-    }
-
-    .copy-btn {
+    .more-projects-toggle {
       font-family: 'JetBrains Mono', monospace;
       font-size: 12px;
       padding: 8px 14px;
@@ -304,7 +310,7 @@
       transition: all 0.2s ease;
     }
 
-    .copy-btn:hover {
+    .more-projects-toggle:hover {
       border-color: var(--accent);
       background: var(--tint-soft);
     }
@@ -482,8 +488,9 @@
         </div>
       </a>
 
-      <!-- 4. Psicológica (Ícone atualizado: Ψ leve + detalhes finos e claros no fundo) -->
-      <a class="card" href="https://psicologica.net.br" target="_blank" rel="noopener noreferrer">
+      <div class="more-projects" id="moreProjects" hidden>
+      <!-- Psicológica (Ícone atualizado: Ψ leve + detalhes finos e claros no fundo) -->
+      <a class="card more-card--psychologica" href="https://psicologica.net.br" target="_blank" rel="noopener noreferrer">
         <div class="card-visual">
           <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <!-- Detalhes finos e muito claros no fundo -->
@@ -520,8 +527,8 @@
         </div>
       </a>
 
-      <!-- 5. Scientific (Ícone atualizado: Átomo clássico, nítido e equilibrado) -->
-      <a class="card" href="https://scientific.futuresystems.tech" target="_blank" rel="noopener noreferrer">
+      <!-- Scientific (Ícone atualizado: Átomo clássico, nítido e equilibrado) -->
+      <a class="card more-card--scientific" href="https://scientific.futuresystems.tech" target="_blank" rel="noopener noreferrer">
         <div class="card-visual">
           <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <!-- Halo técnico sutil -->
@@ -559,24 +566,21 @@
         </div>
       </a>
 
-      <!-- 6. Radar -->
-      <a class="card" href="https://radar.futuresystems.tech" target="_blank" rel="noopener noreferrer">
+      <!-- Radar -->
+      <a class="card more-card--radar" href="https://radar.futuresystems.tech" target="_blank" rel="noopener noreferrer">
         <div class="card-visual">
           <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <circle cx="100" cy="100" r="76" stroke="#111113" stroke-width="1.8" stroke-opacity="0.45"/>
             <circle cx="100" cy="100" r="52" stroke="#111113" stroke-width="1.4" stroke-opacity="0.32"/>
             <circle cx="100" cy="100" r="28" stroke="#111113" stroke-width="1.4" stroke-opacity="0.38"/>
-            <!-- Ticks de escala -->
             <line x1="100" y1="18" x2="100" y2="26" stroke="#111113" stroke-width="1.4" stroke-opacity="0.5"/>
             <line x1="100" y1="174" x2="100" y2="182" stroke="#111113" stroke-width="1.4" stroke-opacity="0.5"/>
             <line x1="18" y1="100" x2="26" y2="100" stroke="#111113" stroke-width="1.4" stroke-opacity="0.5"/>
             <line x1="174" y1="100" x2="182" y2="100" stroke="#111113" stroke-width="1.4" stroke-opacity="0.5"/>
             <line x1="24" y1="100" x2="176" y2="100" stroke="#111113" stroke-opacity="0.16"/>
             <line x1="100" y1="24" x2="100" y2="176" stroke="#111113" stroke-opacity="0.16"/>
-            <!-- Varredura sólida semitransparente -->
             <path d="M100 100 L100 24 A76 76 0 0 1 166 62 Z" fill="#111113" fill-opacity="0.12"/>
             <line x1="100" y1="100" x2="166" y2="62" stroke="#111113" stroke-width="2"/>
-            <!-- 3 alvos com eco -->
             <circle cx="134" cy="68" r="4.5" fill="#111113"/>
             <circle cx="134" cy="68" r="10" stroke="#111113" stroke-opacity="0.35"/>
             <circle cx="72" cy="128" r="3.5" fill="#111113" fill-opacity="0.7"/>
@@ -595,8 +599,9 @@
           <p class="card-desc" data-i18n="descRadar">Inteligência que centraliza e qualifica oportunidades de TI e software no setor público a partir do PNCP. Filtros por modalidade, estado e tecnologia, junto com pontuação de aderência, ajudam empresas a monitorar licitações e identificar contratos relevantes para seus negócios.</p>
         </div>
       </a>
+      </div>
 
-      <!-- 7. Liga dos Heróis (Ícone refeito do zero no estilo minimalista Obsidian) -->
+      <!-- 6. Liga dos Heróis (Ícone refeito do zero no estilo minimalista Obsidian) -->
       <a class="card" href="https://ligadosherois.org" target="_blank" rel="noopener noreferrer">
         <div class="card-visual">
           <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -630,8 +635,8 @@
         </div>
       </a>
 
-      <!-- 8. Impulse (Ícone refeito do zero no estilo minimalista Obsidian) -->
-      <a class="card" href="https://impulse.futuresystems.tech" target="_blank" rel="noopener noreferrer">
+      <!-- 7. Carreira.click (Ícone refeito do zero no estilo minimalista Obsidian) -->
+      <a class="card" href="https://carreira.click" target="_blank" rel="noopener noreferrer">
         <div class="card-visual">
           <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <!-- Anel orbital tracejado fino -->
@@ -658,21 +663,23 @@
         </div>
         <div class="card-body">
           <div class="card-meta">
-            <span class="card-tag" data-i18n="tagImpulse">Carreira &amp; Mentoria</span>
-            <span class="card-domain">impulse.futuresystems.tech ↗</span>
+            <span class="card-tag" data-i18n="tagCarreiraClick">Carreira &amp; Mentoria</span>
+            <span class="card-domain">carreira.click ↗</span>
           </div>
-          <h2 class="card-title">Impulse</h2>
-          <p class="card-desc" data-i18n="descImpulse">Mentoria personalizada para acelerar a carreira de profissionais de tecnologia. O programa oferece orientação individual, planejamento de desenvolvimento, revisão de currículo e portfólio, preparação para entrevistas e estratégias práticas para avançar nos objetivos profissionais.</p>
+          <h2 class="card-title">Carreira.click</h2>
+          <p class="card-desc" data-i18n="descCarreiraClick">Mentoria personalizada para acelerar a carreira de profissionais de tecnologia. O programa oferece orientação individual, planejamento de desenvolvimento, revisão de currículo e portfólio, preparação para entrevistas e estratégias práticas para avançar nos objetivos profissionais.</p>
         </div>
       </a>
 
+      <button
+        class="more-projects-toggle"
+        id="moreProjectsToggle"
+        type="button"
+        aria-controls="moreProjects"
+        aria-expanded="false"
+        data-i18n="showMore"
+      >Ver mais projetos</button>
     </section>
-
-    <!-- RODAPÉ -->
-    <footer class="footer">
-      <span>© 2026 Jozias Martini</span>
-      <button class="copy-btn" type="button" id="copyBtn" data-i18n="copyLink">Copiar link</button>
-    </footer>
 
   </main>
 
@@ -713,29 +720,19 @@
       });
     }
 
-    // Copiar link (compatível com iframes)
-    const copyBtn = document.getElementById('copyBtn');
-    const copyText = isEnglish
-      ? englishTranslations
-      : { copyLink: 'Copiar link', copiedLink: 'Link copiado!', copyFallback: 'Copie o endereço' };
+    const moreProjects = document.getElementById('moreProjects');
+    const moreProjectsToggle = document.getElementById('moreProjectsToggle');
 
-    copyBtn.addEventListener('click', () => {
-      const url = window.location.href || 'https://futuresystems.tech';
-      const tempInput = document.createElement('input');
-      tempInput.value = url;
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      tempInput.setSelectionRange(0, 99999);
-      try {
-        document.execCommand('copy');
-        copyBtn.textContent = copyText.copiedLink;
-      } catch {
-        copyBtn.textContent = copyText.copyFallback;
-      } finally {
-        document.body.removeChild(tempInput);
-        setTimeout(() => { copyBtn.textContent = copyText.copyLink; }, 2000);
-      }
+    moreProjectsToggle.addEventListener('click', () => {
+      const shouldExpand = moreProjects.hidden;
+      moreProjects.hidden = !shouldExpand;
+      moreProjectsToggle.setAttribute('aria-expanded', String(shouldExpand));
+      moreProjectsToggle.textContent = shouldExpand
+        ? (isEnglish ? englishTranslations.showLess : 'Ver menos projetos')
+        : (isEnglish ? englishTranslations.showMore : 'Ver mais projetos');
+      document.querySelector('.projects').classList.toggle('is-expanded', shouldExpand);
     });
+
   </script>
 </body>
 </html>

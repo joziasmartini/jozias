@@ -1,12 +1,12 @@
 window.siteTranslations = {
   en: {
     pageTitle: "Jozias Martini — Building a better future for humankind through technology, education, and inclusion.",
-    pageDescription: "Project portfolio of Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Radar, Liga dos Heróis, and Impulse.",
+    pageDescription: "Project portfolio of Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Liga dos Heróis, and Carreira.click.",
     openGraphTitle: "Jozias Martini — Building a better future for humankind through technology, education, and inclusion.",
     openGraphDescription: "Founder & CTO at Future Systems. Explore projects in applied AI, inclusive education, social impact, and technology.",
     openGraphLocale: "en_US",
     twitterTitle: "Jozias Martini — Building a better future for humankind through technology, education, and inclusion.",
-    twitterDescription: "Projects by Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Radar, Liga dos Heróis, and Impulse.",
+    twitterDescription: "Projects by Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Liga dos Heróis, and Carreira.click.",
     profileImageAlt: "Portrait of Jozias Martini",
     profileSubtitle: "Building a better future for humankind through technology, education, and inclusion.",
     emailLabel: "Email",
@@ -25,10 +25,9 @@ window.siteTranslations = {
     descRadar: "Intelligence that centralizes and qualifies public-sector IT and software opportunities from Brazil’s PNCP procurement portal. Filters for procurement type, state, and technology, combined with relevance scoring, help companies track bids and find opportunities that fit their business.",
     tagLigaHerois: "Impact & Volunteering",
     descLigaHerois: "Gamified volunteering that connects people and companies with local community impact initiatives. Participants complete missions, earn points, and advance through hero levels; companies are also recognized for their involvement and the impact they create.",
-    tagImpulse: "Career & Mentoring",
-    descImpulse: "Personalized mentoring to help technology professionals advance their careers. The program offers one-on-one guidance, development planning, résumé and portfolio reviews, interview preparation, and practical strategies for reaching career goals.",
-    copyLink: "Copy link",
-    copiedLink: "Link copied!",
-    copyFallback: "Copy the address"
+    tagCarreiraClick: "Career & Mentoring",
+    descCarreiraClick: "Personalized mentoring to help technology professionals advance their careers. The program offers one-on-one guidance, development planning, résumé and portfolio reviews, interview preparation, and practical strategies for reaching career goals.",
+    showMore: "Show more projects",
+    showLess: "Show fewer projects"
   }
 };
