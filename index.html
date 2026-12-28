@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jozias Martini — Tecnologia, Educação e Inclusão</title>
+  <meta name="description" content="Portfólio de projetos de Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Radar, Liga dos Heróis e Impulse." />
+  <meta name="author" content="Jozias Martini" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#FAFAFA" />
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Jozias Martini — Tecnologia, Educação e Inclusão" />
+  <meta property="og:description" content="Founder & CTO da Future Systems. Conheça os projetos de IA aplicada, educação inclusiva, impacto social e tecnologia." />
+  <meta property="og:url" content="https://futuresystems.tech" />
+  <meta property="og:image" content="https://placehold.co/1200x630/111113/FAFAFA?text=Jozias+Martini" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jozias Martini — Tecnologia, Educação e Inclusão" />
+  <meta name="twitter:description" content="Portfólio de projetos: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Radar, Liga dos Heróis e Impulse." />
+  <meta name="twitter:image" content="https://placehold.co/1200x630/111113/FAFAFA?text=Jozias+Martini" />
+
+  <!-- Google Fonts: Space Grotesk & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Dados Estruturados JSON-LD (Schema.org Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jozias Martini",
+    "jobTitle": "Founder & CTO",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Future Systems",
+      "url": "https://futuresystems.tech"
+    },
+    "email": "mailto:jozias.martini@gmail.com",
+    "sameAs": [
+      "https://github.com/joziasmartini",
+      "https://www.linkedin.com/in/joziasmartini"
+    ],
+    "affiliation": [
+      { "@type": "Organization", "name": "Future Systems", "url": "https://futuresystems.tech" },
+      { "@type": "Organization", "name": "NeuroAdapt", "url": "https://neuroadapt.net" },
+      { "@type": "Organization", "name": "Azuli", "url": "https://azulieditora.com" },
+      { "@type": "Organization", "name": "Psicológica", "url": "https://psicologica.net.br" },
+      { "@type": "Organization", "name": "Scientific", "url": "https://scientific.futuresystems.tech" },
+      { "@type": "Organization", "name": "Radar", "url": "https://radar.futuresystems.tech" },
+      { "@type": "Organization", "name": "Liga dos Heróis", "url": "https://ligadosherois.org" },
+      { "@type": "Organization", "name": "Impulse", "url": "https://impulse.futuresystems.tech" }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ================================
+       PALETA OBSIDIAN (FIXA)
+       ================================ */
+    :root {
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --surface-alt: #F4F4F5;
+      --ink: #111113;
+      --ink-muted: #52525B;
+      --accent: #111113;
+      --border: #E4E4E7;
+      --dot: rgba(17, 17, 19, 0.08);
+      --tint-soft: rgba(17, 17, 19, 0.045);
+      --tint-mid: rgba(17, 17, 19, 0.14);
+    }
+
+    /* ================================
+       BASE & LAYOUT
+       ================================ */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+      background-size: 24px 24px;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 64px 20px 72px;
+    }
+
+    /* ================================
+       CABEÇALHO / PERFIL
+       ================================ */
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .avatar-wrap {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      padding: 4px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      margin-bottom: 20px;
+      box-shadow: 0 8px 30px -12px var(--tint-mid);
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      background: var(--surface-alt);
+    }
+
+    .profile h1 {
+      font-size: clamp(28px, 4vw, 38px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .profile .subtitle {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: clamp(14px, 2vw, 17px);
+      font-weight: 400;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+      margin-bottom: 24px;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .social-link:hover {
+      border-color: var(--accent);
+      background: var(--tint-soft);
+      transform: translateY(-1px);
+    }
+
+    .social-link svg {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.8;
+    }
+
+    /* ================================
+       CARDS DE PROJETOS
+       ================================ */
+    .projects {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card {
+      display: grid;
+      grid-template-columns: 156px 1fr;
+      gap: 24px;
+      align-items: center;
+      padding: 20px;
+      border-radius: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 14px 36px -18px var(--tint-mid);
+    }
+
+    .card-visual {
+      width: 156px;
+      height: 156px;
+      border-radius: 14px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .card-visual svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .card-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--tint-soft);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .card-domain {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .card-title {
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .card-desc {
+      font-size: 14px;
+      line-height: 1.56;
+      color: var(--ink-muted);
+    }
+
+    /* ================================
+       RODAPÉ
+       ================================ */
+    .footer {
+      margin-top: 52px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .copy-btn {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--accent);
+      background: var(--tint-soft);
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 40px 16px 56px; }
+      .card {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 16px;
+      }
+      .card-visual {
+        width: 100%;
+        height: 148px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- CABEÇALHO / PERFIL -->
+    <header class="profile">
+      <div class="avatar-wrap">
+        <img
+          class="avatar"
+          src="jozias.jpg"
+          alt="Foto de Jozias Martini"
+        />
+      </div>
+      <h1>Jozias Martini</h1>
+      <p class="subtitle">Tecnologia, Educação e Inclusão</p>
+      <div class="social-row">
+        <a class="social-link" href="https://github.com/joziasmartini" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          GitHub
+        </a>
+        <a class="social-link" href="https://www.linkedin.com/in/joziasmartini" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a class="social-link" href="mailto:jozias.martini@gmail.com">
+          <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          E-mail
+        </a>
+      </div>
+    </header>
+
+    <!-- LISTA DE PROJETOS -->
+    <section class="projects" aria-label="Projetos">
+
+      <!-- 1. Future Systems -->
+      <a class="card" href="https://futuresystems.tech" target="_blank" rel="noopener noreferrer">
+        <div class="card-visual">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Grade orbital minimalista -->
+            <circle cx="100" cy="100" r="76" stroke="#111113" stroke-opacity="0.10" stroke-dasharray="3 5"/>
+            <circle cx="100" cy="100" r="56" stroke="#111113" stroke-opacity="0.12"/>
+            <line x1="20" y1="100" x2="34" y2="100" stroke="#111113" stroke-opacity="0.18"/>
+            <line x1="166" y1="100" x2="180" y2="100" stroke="#111113" stroke-opacity="0.18"/>
+            <line x1="100" y1="20" x2="100" y2="34" stroke="#111113" stroke-opacity="0.18"/>
+            <line x1="100" y1="166" x2="100" y2="180" stroke="#111113" stroke-opacity="0.18"/>
+            <!-- Foguete sem gradientes -->
+            <g transform="rotate(42 100 100)">
+              <!-- Aletas -->
+              <path d="M80 106 L57 128 L69 135 L82 126 Z" fill="#111113" fill-opacity="0.10" stroke="#111113" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M120 106 L143 128 L131 135 L118 126 Z" fill="#111113" fill-opacity="0.10" stroke="#111113" stroke-width="2" stroke-linejoin="round"/>
+              <!-- Corpo principal -->
+              <path d="M100 32 C121 56 123 92 119 126 L81 126 C77 92 79 56 100 32 Z" fill="#FFFFFF" stroke="#111113" stroke-width="2.2" stroke-linejoin="round"/>
+              <!-- Painéis internos -->
+              <path d="M88 52 C95 45 105 45 112 52" stroke="#111113" stroke-width="1.4" stroke-opacity="0.45"/>
+              <line x1="81" y1="112" x2="119" y2="112" stroke="#111113" stroke-width="1.2" stroke-opacity="0.3"/>
+              <line x1="100" y1="112" x2="100" y2="126" stroke="#111113" stroke-width="1.2" stroke-opacity="0.25"/>
+              <!-- Janela dupla -->
+              <circle cx="100" cy="80" r="13" fill="#FFFFFF" stroke="#111113" stroke-width="2"/>
+              <circle cx="100" cy="80" r="7" fill="#111113" fill-opacity="0.12" stroke="#111113" stroke-width="1.4"/>
+              <circle cx="97.5" cy="77.5" r="2" fill="#FFFFFF"/>
+              <!-- Bocal -->
+              <path d="M86 126 L82 138 L118 138 L114 126 Z" fill="#111113" fill-opacity="0.12" stroke="#111113" stroke-width="2" stroke-linejoin="round"/>
+              <!-- Chama dupla sólida -->
+              <path d="M89 138 L100 168 L111 138 Z" fill="#111113" fill-opacity="0.22" stroke="#111113" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M94 138 L100 156 L106 138 Z" fill="#111113"/>
+            </g>
+            <!-- Estrelas minimalistas -->
+            <path d="M44 54 L46 59 L51 61 L46 63 L44 68 L42 63 L37 61 L42 59 Z" fill="#111113" fill-opacity="0.4"/>
+            <path d="M154 140 L156 144 L160 146 L156 148 L154 152 L152 148 L148 146 L152 144 Z" fill="#111113" fill-opacity="0.35"/>
+            <circle cx="148" cy="52" r="2" fill="#111113" fill-opacity="0.4"/>
+            <circle cx="52" cy="148" r="1.8" fill="#111113" fill-opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-tag">Sistemas &amp; IA</span>
+            <span class="card-domain">futuresystems.tech ↗</span>
+          </div>
+          <h2 class="card-title">Future Systems</h2>
+          <p class="card-desc">Empresa que projeta e implementa sistemas inteligentes, automações e soluções baseadas em inteligência artificial que transformam processos complexos em operações eficientes, conectadas e escaláveis. Combina engenharia de software, integração de sistemas e tecnologias de ponta para reduzir custos, eliminar tarefas repetitivas e aumentar a produtividade.</p>
+        </div>
+      </a>
+
+      <!-- 2. NeuroAdapt -->
+      <a class="card" href="https://neuroadapt.net" target="_blank" rel="noopener noreferrer">
+        <div class="card-visual">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Anel orbital externo r=70 -->
+            <circle cx="100" cy="100" r="70" stroke="#111113" stroke-opacity="0.16" stroke-dasharray="3 4"/>
+            <!-- Círculo central -->
+            <circle cx="100" cy="100" r="40" fill="#FFFFFF" stroke="#111113" stroke-width="1.8"/>
+            <!-- 5 linhas tracejadas radiais até r=70 -->
+            <line x1="100" y1="60" x2="100" y2="30" stroke="#111113" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="2 3"/>
+            <line x1="138" y1="88" x2="166.6" y2="78.4" stroke="#111113" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="2 3"/>
+            <line x1="123.5" y1="132.4" x2="141.1" y2="156.6" stroke="#111113" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="2 3"/>
+            <line x1="76.5" y1="132.4" x2="58.9" y2="156.6" stroke="#111113" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="2 3"/>
+            <line x1="62" y1="88" x2="33.4" y2="78.4" stroke="#111113" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="2 3"/>
+            <!-- 5 nós duplos externos -->
+            <g fill="#FFFFFF" stroke="#111113" stroke-width="1.8">
+              <circle cx="100" cy="30" r="7"/><circle cx="100" cy="30" r="2.2" fill="#111113" stroke="none"/>
+              <circle cx="166.6" cy="78.4" r="7"/><circle cx="166.6" cy="78.4" r="2.2" fill="#111113" stroke="none"/>
+              <circle cx="141.1" cy="156.6" r="7"/><circle cx="141.1" cy="156.6" r="2.2" fill="#111113" stroke="none"/>
+              <circle cx="58.9" cy="156.6" r="7"/><circle cx="58.9" cy="156.6" r="2.2" fill="#111113" stroke="none"/>
+              <circle cx="33.4" cy="78.4" r="7"/><circle cx="33.4" cy="78.4" r="2.2" fill="#111113" stroke="none"/>
+            </g>
+            <!-- Cérebro simétrico detalhado -->
+            <path d="M98 78 C89 78 83 84 83 91 C79 93 78 99 81 104 C79 111 84 118 91 118 C94 121 98 121 98 117 Z" fill="#111113" fill-opacity="0.08" stroke="#111113" stroke-width="1.9" stroke-linejoin="round"/>
+            <path d="M102 78 C111 78 117 84 117 91 C121 93 122 99 119 104 C121 111 116 118 109 118 C106 121 102 121 102 117 Z" fill="#111113" fill-opacity="0.08" stroke="#111113" stroke-width="1.9" stroke-linejoin="round"/>
+            <path d="M89 91 C92 92 94 90 95 88 M86 102 C90 100 94 102 95 106 M88 112 C91 111 94 112 96 114 M111 91 C108 92 106 90 105 88 M114 102 C110 100 106 102 105 106 M112 112 C109 111 106 112 104 114" stroke="#111113" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="91" cy="85" r="1.4" fill="#111113"/>
+            <circle cx="109" cy="85" r="1.4" fill="#111113"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-tag">Educação &amp; Inclusão</span>
+            <span class="card-domain">neuroadapt.net ↗</span>
+          </div>
+          <h2 class="card-title">NeuroAdapt</h2>
+          <p class="card-desc">Plataforma de tecnologia educacional que utiliza inteligência artificial e metodologias de acessibilidade para adaptar atividades, avaliações e conteúdos para estudantes neurodivergentes, com foco em autismo, TDAH, dislexia e discalculia. A solução ajuda instituições de ensino a promover inclusão em escala, reduzindo o tempo de adaptação de materiais e fortalecendo a aprendizagem com mais acessibilidade e consistência.</p>
+        </div>
+      </a>
+
+      <!-- 3. Azuli -->
+      <a class="card" href="https://azulieditora.com" target="_blank" rel="noopener noreferrer">
+        <div class="card-visual">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="100" cy="100" r="76" stroke="#111113" stroke-opacity="0.10" stroke-dasharray="3 5"/>
+            <!-- Camadas de páginas e base (sem marca-página) -->
+            <path d="M36 138 C56 128 80 128 100 138 C120 128 144 128 164 138 L164 146 C144 136 120 136 100 146 C80 136 56 136 36 146 Z" fill="#111113" fill-opacity="0.10" stroke="#111113" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M40 130 C58 121 82 121 100 131 C118 121 142 121 160 130" stroke="#111113" stroke-width="1.4" stroke-opacity="0.45"/>
+            <!-- Página esquerda -->
+            <path d="M100 62 C82 52 58 54 42 64 L42 132 C58 122 82 120 100 130 Z" fill="#FFFFFF" stroke="#111113" stroke-width="2" stroke-linejoin="round"/>
+            <!-- Página direita -->
+            <path d="M100 62 C118 52 142 54 158 64 L158 132 C142 122 118 120 100 130 Z" fill="#111113" fill-opacity="0.06" stroke="#111113" stroke-width="2" stroke-linejoin="round"/>
+            <!-- Linhas de texto -->
+            <path d="M54 78 C66 73 80 73 89 77 M54 91 C66 86 80 86 89 90 M54 104 C66 99 80 99 89 103 M54 117 C64 113 76 113 84 116" stroke="#111113" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.45"/>
+            <path d="M146 78 C134 73 120 73 111 77 M146 91 C134 86 120 86 111 90 M146 104 C134 99 120 99 111 103 M146 117 C136 113 124 113 116 116" stroke="#111113" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.45"/>
+            <!-- Estrela sutil no topo -->
+            <path d="M100 32 L103.5 41.5 L113 45 L103.5 48.5 L100 58 L96.5 48.5 L87 45 L96.5 41.5 Z" fill="#111113" fill-opacity="0.16" stroke="#111113" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-tag">Livros &amp; Autismo</span>
+            <span class="card-domain">azulieditora.com ↗</span>
+          </div>
+          <h2 class="card-title">Azuli</h2>
+          <p class="card-desc">Coleção de livros e conteúdos criados especialmente para o desenvolvimento de crianças autistas com atividades adaptadas, plataforma digital e distribuição gratuita. Cada obra reúne histórias inclusivas, orientação para famílias, aprofundamento técnico e atividades interativas, além de acesso contínuo a conteúdos digitais.</p>
+        </div>
+      </a>
+
+      <!-- 4. Psicológica (Ícone atualizado: Ψ leve + detalhes finos e claros no fundo) -->
+      <a class="card" href="https://psicologica.net.br" target="_blank" rel="noopener noreferrer">
+        <div class="card-visual">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Detalhes finos e muito claros no fundo -->
+            <line x1="100" y1="22" x2="100" y2="178" stroke="#111113" stroke-width="0.9" stroke-opacity="0.11" stroke-dasharray="2 4"/>
+            <line x1="26" y1="100" x2="174" y2="100" stroke="#111113" stroke-width="0.9" stroke-opacity="0.11" stroke-dasharray="2 4"/>
+            <path d="M38 96 A62 62 0 0 1 162 96" stroke="#111113" stroke-width="1" stroke-opacity="0.12" stroke-linecap="round"/>
+            <path d="M52 108 A48 48 0 0 0 148 108" stroke="#111113" stroke-width="1" stroke-opacity="0.12" stroke-dasharray="3 4" stroke-linecap="round"/>
+            <!-- Pequenos marcadores geométricos suaves -->
+            <line x1="36" y1="52" x2="46" y2="52" stroke="#111113" stroke-width="1" stroke-opacity="0.16"/>
+            <line x1="41" y1="47" x2="41" y2="57" stroke="#111113" stroke-width="1" stroke-opacity="0.16"/>
+            <line x1="154" y1="146" x2="164" y2="146" stroke="#111113" stroke-width="1" stroke-opacity="0.16"/>
+            <line x1="159" y1="141" x2="159" y2="151" stroke="#111113" stroke-width="1" stroke-opacity="0.16"/>
+            <circle cx="152" cy="56" r="2.2" fill="#111113" fill-opacity="0.12"/>
+            <circle cx="48" cy="144" r="2.2" fill="#111113" fill-opacity="0.12"/>
+            <line x1="68" y1="166" x2="132" y2="166" stroke="#111113" stroke-width="1" stroke-opacity="0.14"/>
+
+            <!-- Símbolo Ψ (Psi) leve e elegante -->
+            <path d="M64 62 L64 90 C64 114 80 128 100 128 C120 128 136 114 136 90 L136 62" stroke="#111113" stroke-width="2.1" stroke-linecap="round"/>
+            <line x1="100" y1="46" x2="100" y2="154" stroke="#111113" stroke-width="2.1" stroke-linecap="round"/>
+            <line x1="87" y1="154" x2="113" y2="154" stroke="#111113" stroke-width="2.1" stroke-linecap="round"/>
+            <!-- Terminações refinadas -->
+            <line x1="58" y1="62" x2="70" y2="62" stroke="#111113" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="130" y1="62" x2="142" y2="62" stroke="#111113" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="94" y1="46" x2="106" y2="46" stroke="#111113" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-tag">Saúde Mental &amp; Plataforma</span>
+            <span class="card-domain">psicologica.net.br ↗</span>
+          </div>
+          <h2 class="card-title">Psicológica</h2>
+          <p class="card-desc">Plataforma feita para ajudar psicólogos a lotarem suas agendas com uma mensalidade acessível, reinvestindo a assinatura diretamente em tráfego para o perfil do profissional. O psicólogo recebe contatos diretos dos pacientes e fica com 100% dos valores das consultas, sem taxas, contratos longos ou intermediários.</p>
+        </div>
+      </a>
+
+      <!-- 5. Scientific (Ícone atualizado: Átomo clássico, nítido e equilibrado) -->
+      <a class="card" href="https://scientific.futuresystems.tech" target="_blank" rel="noopener noreferrer">
+        <div class="card-visual">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Halo técnico sutil -->
+            <circle cx="100" cy="100" r="78" stroke="#111113" stroke-width="1" stroke-opacity="0.09" stroke-dasharray="2 5"/>
+            <!-- 3 órbitas elípticas inclinadas precisas -->
+            <ellipse cx="100" cy="100" rx="70" ry="26" stroke="#111113" stroke-width="1.8" stroke-opacity="0.82"/>
+            <ellipse cx="100" cy="100" rx="70" ry="26" transform="rotate(60 100 100)" stroke="#111113" stroke-width="1.8" stroke-opacity="0.82"/>
+            <ellipse cx="100" cy="100" rx="70" ry="26" transform="rotate(120 100 100)" stroke="#111113" stroke-width="1.8" stroke-opacity="0.82"/>
+            <!-- Núcleo central definido -->
+            <circle cx="100" cy="100" r="14" fill="#FFFFFF" stroke="#111113" stroke-width="1.9"/>
+            <circle cx="96.5" cy="97.5" r="4.2" fill="#111113" fill-opacity="0.85"/>
+            <circle cx="104.2" cy="98" r="3.8" fill="#111113" fill-opacity="0.35" stroke="#111113" stroke-width="1.1"/>
+            <circle cx="100.2" cy="105" r="3.8" fill="#111113" fill-opacity="0.85"/>
+            <!-- Elétrons bem distribuídos nas órbitas -->
+            <g>
+              <circle cx="170" cy="100" r="5" fill="#111113"/>
+              <circle cx="170" cy="100" r="8" stroke="#111113" stroke-width="1" stroke-opacity="0.22"/>
+            </g>
+            <g>
+              <circle cx="65" cy="39.4" r="5" fill="#FFFFFF" stroke="#111113" stroke-width="2"/>
+            </g>
+            <g>
+              <circle cx="65" cy="160.6" r="5" fill="#111113"/>
+              <circle cx="65" cy="160.6" r="8" stroke="#111113" stroke-width="1" stroke-opacity="0.22"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-tag">Ciência &amp; Aprendizagem</span>
+            <span class="card-domain">scientific.futuresystems.tech ↗</span>
+          </div>
+          <h2 class="card-title">Scientific</h2>
+          <p class="card-desc">Plataforma interativa que simplifica a leitura dos artigos científicos que mudaram o mundo. Transforma a aprendizagem de papers complexos em uma experiência dinâmica e acessível por meio de flashcards, mapas mentais, sínteses executivas, questões de fixação e análises de aplicação prática, permitindo que profissionais e estudantes absorvam o conhecimento científico fundamental e o conectem diretamente à prática.</p>
+        </div>
+      </a>
+
+      <!-- 6. Radar -->
+      <a class="card" href="https://radar.futuresystems.tech" target="_blank" rel="noopener noreferrer">
+        <div class="card-visual">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="100" cy="100" r="76" stroke="#111113" stroke-width="1.8" stroke-opacity="0.45"/>
+            <circle cx="100" cy="100" r="52" stroke="#111113" stroke-width="1.4" stroke-opacity="0.32"/>
+            <circle cx="100" cy="100" r="28" stroke="#111113" stroke-width="1.4" stroke-opacity="0.38"/>
+            <!-- Ticks de escala -->
+            <line x1="100" y1="18" x2="100" y2="26" stroke="#111113" stroke-width="1.4" stroke-opacity="0.5"/>
+            <line x1="100" y1="174" x2="100" y2="182" stroke="#111113" stroke-width="1.4" stroke-opacity="0.5"/>
+            <line x1="18" y1="100" x2="26" y2="100" stroke="#111113" stroke-width="1.4" stroke-opacity="0.5"/>
+            <line x1="174" y1="100" x2="182" y2="100" stroke="#111113" stroke-width="1.4" stroke-opacity="0.5"/>
+            <line x1="24" y1="100" x2="176" y2="100" stroke="#111113" stroke-opacity="0.16"/>
+            <line x1="100" y1="24" x2="100" y2="176" stroke="#111113" stroke-opacity="0.16"/>
+            <!-- Varredura sólida semitransparente -->
+            <path d="M100 100 L100 24 A76 76 0 0 1 166 62 Z" fill="#111113" fill-opacity="0.12"/>
+            <line x1="100" y1="100" x2="166" y2="62" stroke="#111113" stroke-width="2"/>
+            <!-- 3 alvos com eco -->
+            <circle cx="134" cy="68" r="4.5" fill="#111113"/>
+            <circle cx="134" cy="68" r="10" stroke="#111113" stroke-opacity="0.35"/>
+            <circle cx="72" cy="128" r="3.5" fill="#111113" fill-opacity="0.7"/>
+            <circle cx="72" cy="128" r="8" stroke="#111113" stroke-opacity="0.22"/>
+            <circle cx="122" cy="122" r="3" fill="#111113" fill-opacity="0.5"/>
+            <circle cx="122" cy="122" r="7" stroke="#111113" stroke-opacity="0.18"/>
+            <circle cx="100" cy="100" r="4" fill="#111113"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-tag">Dados &amp; GovTech</span>
+            <span class="card-domain">radar.futuresystems.tech ↗</span>
+          </div>
+          <h2 class="card-title">Radar</h2>
+          <p class="card-desc">Plataforma de inteligência que centraliza e qualifica oportunidades de TI e Software no Setor Público diretamente do PNCP. Utilizando algoritmos de pontuação de aderência e filtros personalizáveis por modalidade, estado e tecnologia, otimiza o monitoramento de licitações para empresas encontrarem os contratos de tecnologia, automação, nuvem e inteligência artificial mais relevantes para o seu negócio.</p>
+        </div>
+      </a>
+
+      <!-- 7. Liga dos Heróis (Ícone refeito do zero no estilo minimalista Obsidian) -->
+      <a class="card" href="https://ligadosherois.org" target="_blank" rel="noopener noreferrer">
+        <div class="card-visual">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Anel orbital tracejado fino -->
+            <circle cx="100" cy="100" r="76" stroke="#111113" stroke-width="1" stroke-opacity="0.10" stroke-dasharray="3 5"/>
+            <!-- Pequenos marcadores/estrelas sutis nos cantos -->
+            <path d="M40 48 L41.8 52.2 L46 54 L41.8 55.8 L40 60 L38.2 55.8 L34 54 L38.2 52.2 Z" fill="#111113" fill-opacity="0.22"/>
+            <path d="M160 140 L161.8 144.2 L166 146 L161.8 147.8 L160 152 L158.2 147.8 L154 146 L158.2 144.2 Z" fill="#111113" fill-opacity="0.20"/>
+            <circle cx="158" cy="52" r="2" fill="#111113" fill-opacity="0.18"/>
+            <circle cx="42" cy="148" r="1.8" fill="#111113" fill-opacity="0.18"/>
+            <!-- Escudo heráldico elegante e limpo -->
+            <path d="M100 32 L150 50 L146 106 C142 135 123 155 100 168 C77 155 58 135 54 106 L50 50 Z" fill="#FFFFFF" stroke="#111113" stroke-width="2" stroke-linejoin="round"/>
+            <!-- Camada interna sutil à direita (efeito facetado minimalista) -->
+            <path d="M100 32 L150 50 L146 106 C142 135 123 155 100 168 Z" fill="#111113" fill-opacity="0.06"/>
+            <!-- Borda interna fina -->
+            <path d="M100 42 L141 56.5 L137.5 104.5 C134 128 119 145 100 156 C81 145 66 128 62.5 104.5 L59 56.5 Z" stroke="#111113" stroke-width="1.2" stroke-opacity="0.18" stroke-linejoin="round"/>
+            <!-- Linha divisória central fina -->
+            <line x1="100" y1="42" x2="100" y2="156" stroke="#111113" stroke-width="1" stroke-opacity="0.14"/>
+            <!-- Emblema de estrela de 5 pontas com duplo contorno -->
+            <polygon points="100,66 109.4,86.5 131.8,88.8 114.9,103.6 119.6,125.6 100,114.2 80.4,125.6 85.1,103.6 68.2,88.8 90.6,86.5" fill="#111113" fill-opacity="0.10" stroke="#111113" stroke-width="1.8" stroke-linejoin="round"/>
+            <polygon points="100,77 105.4,88.8 118.2,90.1 108.5,98.6 111.2,111.2 100,104.7 88.8,111.2 91.5,98.6 81.8,90.1 94.6,88.8" fill="#FFFFFF" stroke="#111113" stroke-width="1.2" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-tag">Impacto &amp; Voluntariado</span>
+            <span class="card-domain">ligadosherois.org ↗</span>
+          </div>
+          <h2 class="card-title">Liga dos Heróis</h2>
+          <p class="card-desc">Plataforma de voluntariado gamificado que conecta voluntários e empresas a ações de impacto para a comunidade local. A iniciativa oferece missões, ranking, pontos, recompensas e níveis de herói, enquanto empresas participantes recebem selo de reconhecimento e visibilidade institucional.</p>
+        </div>
+      </a>
+
+      <!-- 8. Impulse (Ícone refeito do zero no estilo minimalista Obsidian) -->
+      <a class="card" href="https://impulse.futuresystems.tech" target="_blank" rel="noopener noreferrer">
+        <div class="card-visual">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Anel orbital tracejado fino -->
+            <circle cx="100" cy="100" r="76" stroke="#111113" stroke-width="1" stroke-opacity="0.10" stroke-dasharray="3 5"/>
+            <!-- Eixos guia leves -->
+            <line x1="34" y1="146" x2="166" y2="146" stroke="#111113" stroke-width="1" stroke-opacity="0.14"/>
+            <line x1="54" y1="34" x2="54" y2="166" stroke="#111113" stroke-width="1" stroke-opacity="0.10" stroke-dasharray="2 4"/>
+            <!-- Três níveis de degraus/arcos ascendentes sutis -->
+            <path d="M54 146 L54 130 A16 16 0 0 1 70 114 L84 114 L84 146 Z" fill="#111113" fill-opacity="0.08" stroke="#111113" stroke-width="1.2" stroke-opacity="0.18"/>
+            <path d="M84 146 L84 104 A16 16 0 0 1 100 88 L116 88 L116 146 Z" fill="#111113" fill-opacity="0.08" stroke="#111113" stroke-width="1.2" stroke-opacity="0.18"/>
+            <path d="M116 146 L116 78 A16 16 0 0 1 132 62 L148 62 L148 146 Z" fill="#111113" fill-opacity="0.08" stroke="#111113" stroke-width="1.2" stroke-opacity="0.18"/>
+            <!-- Trajetória curva/diagonal precisa de impulso -->
+            <path d="M46 138 C78 134 94 98 118 82 C131 73 142 64 154 50" stroke="#111113" stroke-width="2.2" stroke-linecap="round"/>
+            <!-- Ponta de seta elegante -->
+            <polyline points="140,50 154,50 154,64" stroke="#111113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Dois pequenos nós secundários ao longo do percurso -->
+            <circle cx="72" cy="126" r="4" fill="#FFFFFF" stroke="#111113" stroke-width="1.8"/>
+            <circle cx="109" cy="89" r="4.5" fill="#FFFFFF" stroke="#111113" stroke-width="1.8"/>
+            <!-- Nó duplo no ponto de destaque -->
+            <circle cx="154" cy="50" r="8" stroke="#111113" stroke-width="1" stroke-opacity="0.22"/>
+            <circle cx="154" cy="50" r="4.5" fill="#FFFFFF" stroke="#111113" stroke-width="1.8"/>
+            <circle cx="154" cy="50" r="1.8" fill="#111113"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-tag">Carreira &amp; Mentoria</span>
+            <span class="card-domain">impulse.futuresystems.tech ↗</span>
+          </div>
+          <h2 class="card-title">Impulse</h2>
+          <p class="card-desc">Assinatura de mentoria personalizada para acelerar a carreira de engenheiros de software e profissionais de tecnologia. O programa oferece orientação individual, planejamento de desenvolvimento, revisão de portfólio e currículo, simulação de entrevistas e estratégias para crescimento profissional.</p>
+        </div>
+      </a>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+      <span>© 2026 Jozias Martini</span>
+      <button class="copy-btn" type="button" id="copyBtn">Copiar link</button>
+    </footer>
+
+  </main>
+
+  <script>
+    // Copiar link (compatível com iframes)
+    const copyBtn = document.getElementById('copyBtn');
+    copyBtn.addEventListener('click', () => {
+      const url = window.location.href || 'https://futuresystems.tech';
+      const tempInput = document.createElement('input');
+      tempInput.value = url;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      tempInput.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+        copyBtn.textContent = 'Link copiado!';
+      } catch {
+        copyBtn.textContent = 'Copie o endereço';
+      } finally {
+        document.body.removeChild(tempInput);
+        setTimeout(() => { copyBtn.textContent = 'Copiar link'; }, 2000);
+      }
+    });
+  </script>
+</body>
+</html>
