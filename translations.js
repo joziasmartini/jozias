@@ -12,7 +12,7 @@ window.siteTranslations = {
     emailLabel: "Email",
     projectsLabel: "Projects",
     tagFutureSystems: "Systems & AI",
-    descFutureSystems: "Projects and implementation of intelligent systems, automations, and AI solutions that turn complex processes into efficient, scalable operations. Future Systems combines software engineering and system integration to reduce costs, eliminate repetitive tasks, and boost productivity.",
+    descFutureSystems: "Projects and implementation of intelligent systems, automations, and AI solutions that turn complex workflows into scalable operations. We combine software engineering and system integration to cut costs, eliminate repetitive work, and boost productivity.",
     tagNeuroAdapt: "Education & Inclusion",
     descNeuroAdapt: "An educational technology platform that uses artificial intelligence and accessibility methods to adapt activities, assessments, and learning materials for neurodivergent students, including those with autism, ADHD, dyslexia, and dyscalculia. It helps schools advance inclusive learning with more accessible materials.",
     tagAzuli: "Books & Autism",
