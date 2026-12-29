@@ -319,19 +319,26 @@
       .container { padding: 40px 16px 56px; }
       .card {
         grid-template-columns: 1fr;
-        gap: 16px;
+        grid-template-areas:
+          "visual"
+          "domain"
+          "title"
+          "description";
+        row-gap: 8px;
         padding: 16px;
       }
-      .card-meta {
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        gap: 8px;
-      }
+      .card-body,
+      .card-meta { display: contents; }
+      .card-tag { display: none; }
       .card-visual {
+        grid-area: visual;
         width: 100%;
         height: 148px;
+        margin-bottom: 8px;
       }
+      .card-domain { grid-area: domain; justify-self: center; }
+      .card-title { grid-area: title; text-align: center; }
+      .card-desc { grid-area: description; }
     }
   </style>
 </head>
