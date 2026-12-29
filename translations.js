@@ -1,12 +1,12 @@
 window.siteTranslations = {
   en: {
     pageTitle: "Jozias Martini — Building a better future for humankind through technology, education, and inclusion.",
-    pageDescription: "Project portfolio of Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Liga dos Heróis, and CarreiraClick.",
+    pageDescription: "Project portfolio of Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Liga dos Heróis, CarreiraClick, and Collapse.",
     openGraphTitle: "Jozias Martini — Building a better future for humankind through technology, education, and inclusion.",
     openGraphDescription: "Founder & CTO at Future Systems. Explore projects in applied AI, inclusive education, social impact, and technology.",
     openGraphLocale: "en_US",
     twitterTitle: "Jozias Martini — Building a better future for humankind through technology, education, and inclusion.",
-    twitterDescription: "Projects by Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Liga dos Heróis, and CarreiraClick.",
+    twitterDescription: "Projects by Jozias Martini: Future Systems, NeuroAdapt, Azuli, Psicológica, Scientific, Liga dos Heróis, CarreiraClick, and Collapse.",
     profileImageAlt: "Portrait of Jozias Martini",
     profileSubtitle: "Building a better future for humankind through technology, education, and inclusion.",
     emailLabel: "Email",
@@ -27,6 +27,8 @@ window.siteTranslations = {
     descLigaHerois: "Gamified volunteering that connects people and companies with local community impact initiatives. Participants complete missions, earn points, and advance through hero levels; companies are also recognized for their involvement and the impact they create.",
     tagCarreiraClick: "Career & Mentoring",
     descCarreiraClick: "Personalized mentoring to help technology professionals advance their careers. The program offers one-on-one guidance, development planning, résumé and portfolio reviews, interview preparation, and practical strategies for reaching career goals.",
+    tagCollapse: "Games & Survival",
+    descCollapse: "A post-apocalyptic survival game focused on resource management, exploring locations, and moral choices that directly affect the lives of people and communities after a nuclear war. Every route, ration, and alliance shapes the shelter’s future and the balance between scarcity, trust, and resilience.",
     showMore: "Show more projects",
     showLess: "Show fewer projects"
   }
